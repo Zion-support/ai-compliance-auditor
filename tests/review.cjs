@@ -10,7 +10,9 @@ for (const path of languages) {
   test((path || 'en') + ' review form, translations and related apps', () => {
     assert.equal(page.match(/type="checkbox"/g).length, 4);
     assert.equal(page.match(/aria-current="page"/g).length, 1);
-    assert.equal(page.match(/<a [^>]*hreflang=/g).length, 5);
+    const header = page.match(/<header>[\s\S]*?<\/header>/)[0];
+    assert.equal(header.match(/<a [^>]*hreflang=/g).length, 5);
+    assert.equal(page.match(/<a [^>]*hreflang=/g).length, path ? 6 : 5);
     assert.match(page, /method="dialog"/);
     for (const app of suite) {
       assert.ok(page.includes('https://ziontechgroup.com/' + app + '/' + path + '"'));
