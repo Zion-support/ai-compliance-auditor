@@ -30,10 +30,12 @@
 </form>
 <h2>Explorer les thèmes de la revue d’IA</h2>
 <form method="dialog" id="screen" autocomplete="off">
-<label>Décrivez un cas fictif sans données personnelles. Les mots-clés suggèrent des vérifications. D’autres sujets peuvent aussi être pertinents.<input id="p" value="Un chatbot automatisé trie les demandes des clients en Europe" maxlength="500" pattern=".*\S.*" required></label>
+<p id="keyword-boundary">Les mots-clés sont comparés littéralement, sans interprétation de la négation ou du contexte. Par exemple, « Routage automatisé » et « Sans routage automatisé » suggèrent 1 sujet sur 4 ; « Revue manuelle » en suggère 0 sur 4. Le nombre indique les groupes correspondants, pas le risque, la conformité, les exigences manquantes ou l’autorisation du pilote. Examinez les quatre sujets avec une personne qualifiée.</p>
+<label>Décrivez un cas fictif sans données personnelles. Les mots-clés suggèrent des vérifications. D’autres sujets peuvent aussi être pertinents.<input id="p" aria-describedby="keyword-boundary" value="Un chatbot automatisé trie les demandes des clients en Europe" maxlength="500" pattern=".*\S.*" required></label>
 <button type="submit">Voir les suggestions</button>
 <div id="o" class="result" role="status" tabindex="-1"></div>
 </form>
+<p><a id="readiness-review-link" href="https://ziontechgroup.com/ai-readiness-assessment/index-fr.html#assessment-boundary" lang="fr" hreflang="fr">Consultez l’évaluation distincte de préparation et ses limites de gouvernance</a>.</p>
 <h2 id="written-pilot-brief-20261008">Outils associés</h2>
 <nav class="tools" aria-label="Outils associés"><a href="https://ziontechgroup.com/security-awareness-coach/fr/">S’entraîner à signaler une demande suspecte</a>
 <a href="https://ziontechgroup.com/zion-ai-vendor-risk/fr/">Vérifier les justificatifs d’un prestataire</a>

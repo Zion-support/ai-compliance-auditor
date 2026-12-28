@@ -30,10 +30,12 @@
 </form>
 <h2>Explore the AI review topics</h2>
 <form method="dialog" id="screen" autocomplete="off">
-<label>Describe a fictional case without personal information. Keyword matches highlight questions for review. Other topics may also apply.<input id="p" value="An automated chatbot sorts customer tickets in Europe" maxlength="500" pattern=".*\S.*" required></label>
+<p id="keyword-boundary">Literal keyword matches do not interpret negation or context. For example, “Automated routing” and “No automated routing” both suggest 1 of 4 topics; “Manual review” suggests 0 of 4. The count reflects matching groups, not risk, compliance, missing requirements or pilot approval. Review all four topics with a qualified reviewer.</p>
+<label>Describe a fictional case without personal information. Keyword matches highlight questions for review. Other topics may also apply.<input id="p" aria-describedby="keyword-boundary" value="An automated chatbot sorts customer tickets in Europe" maxlength="500" pattern=".*\S.*" required></label>
 <button type="submit">Show suggested topics</button>
 <div id="o" class="result" role="status" tabindex="-1"></div>
 </form>
+<p><a id="readiness-review-link" href="https://ziontechgroup.com/ai-readiness-assessment/#assessment-boundary" lang="en" hreflang="en">Review the separate readiness assessment and its governance limits</a>.</p>
 <h2 id="written-pilot-brief-20261008">Related tools</h2>
 <nav class="tools" aria-label="Related tools"><a href="https://ziontechgroup.com/security-awareness-coach/">Practise reporting an unusual request</a>
 <a href="https://ziontechgroup.com/zion-ai-vendor-risk/">Review a supplier’s evidence</a>

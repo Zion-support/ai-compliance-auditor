@@ -30,10 +30,12 @@
 </form>
 <h2>Themen der KI-Prüfung erkunden</h2>
 <form method="dialog" id="screen" autocomplete="off">
-<label>Beschreiben Sie ein fiktives Beispiel ohne persönliche Daten. Schlüsselwörter liefern Prüfvorschläge. Weitere Themen können ebenfalls relevant sein.<input id="p" value="Ein automatisierter Chatbot sortiert Kundenanfragen in Europa" maxlength="500" pattern=".*\S.*" required></label>
+<p id="keyword-boundary">Schlüsselwörter werden wörtlich verglichen, ohne Verneinung oder Kontext zu interpretieren. Beispielsweise ergeben „Automatische Weiterleitung“ und „Keine automatische Weiterleitung“ jeweils 1 von 4 vorgeschlagenen Themen; „Manuelle Prüfung“ ergibt 0 von 4. Die Anzahl beschreibt gefundene Gruppen, nicht Risiko, Konformität, fehlende Anforderungen oder Pilotfreigabe. Prüfen Sie alle vier Themen mit einer qualifizierten Person.</p>
+<label>Beschreiben Sie ein fiktives Beispiel ohne persönliche Daten. Schlüsselwörter liefern Prüfvorschläge. Weitere Themen können ebenfalls relevant sein.<input id="p" aria-describedby="keyword-boundary" value="Ein automatisierter Chatbot sortiert Kundenanfragen in Europa" maxlength="500" pattern=".*\S.*" required></label>
 <button type="submit">Vorschläge anzeigen</button>
 <div id="o" class="result" role="status" tabindex="-1"></div>
 </form>
+<p><a id="readiness-review-link" href="https://ziontechgroup.com/ai-readiness-assessment/index-de.html#assessment-boundary" lang="de" hreflang="de">Die separate Bereitschaftsbewertung und ihre Governance-Grenzen ansehen</a>.</p>
 <h2 id="written-pilot-brief-20261008">Weitere Werkzeuge</h2>
 <nav class="tools" aria-label="Weitere Werkzeuge"><a href="https://ziontechgroup.com/security-awareness-coach/de/">Den Umgang mit verdächtigen Anfragen üben</a>
 <a href="https://ziontechgroup.com/zion-ai-vendor-risk/de/">Lieferantennachweise prüfen</a>
