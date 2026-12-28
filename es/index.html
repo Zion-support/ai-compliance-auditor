@@ -30,10 +30,12 @@
 </form>
 <h2>Explorar temas de revisión de IA</h2>
 <form method="dialog" id="screen" autocomplete="off">
-<label>Describe un caso ficticio sin datos personales. Las palabras clave sugieren puntos para revisar. También pueden aplicarse otros temas.<input id="p" value="Un chatbot automatizado clasifica avisos de clientes en Europa" maxlength="500" pattern=".*\S.*" required></label>
+<p id="keyword-boundary">Las palabras clave se comparan literalmente, sin interpretar negación ni contexto. Por ejemplo, «Enrutamiento automatizado» y «Sin enrutamiento automatizado» sugieren 1 de 4 temas; «Revisión manual» sugiere 0 de 4. El recuento indica grupos encontrados, no riesgo, cumplimiento, requisitos faltantes ni aprobación del piloto. Revise los cuatro temas con un responsable cualificado.</p>
+<label>Describe un caso ficticio sin datos personales. Las palabras clave sugieren puntos para revisar. También pueden aplicarse otros temas.<input id="p" aria-describedby="keyword-boundary" value="Un chatbot automatizado clasifica avisos de clientes en Europa" maxlength="500" pattern=".*\S.*" required></label>
 <button type="submit">Ver sugerencias</button>
 <div id="o" class="result" role="status" tabindex="-1"></div>
 </form>
+<p><a id="readiness-review-link" href="https://ziontechgroup.com/ai-readiness-assessment/index-es.html#assessment-boundary" lang="es" hreflang="es">Consulte la evaluación independiente de preparación y sus límites de gobernanza</a>.</p>
 <h2 id="written-pilot-brief-20261008">Herramientas relacionadas</h2>
 <nav class="tools" aria-label="Herramientas relacionadas"><a href="https://ziontechgroup.com/security-awareness-coach/es/">Practicar cómo informar de una solicitud sospechosa</a>
 <a href="https://ziontechgroup.com/zion-ai-vendor-risk/es/">Comprobar las evidencias de un proveedor</a>
